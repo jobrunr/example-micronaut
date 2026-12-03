@@ -1,3 +1,7 @@
+# Moved
+
+For an up-to-date example, please checkout https://github.com/jobrunr/jobrunr-examples/tree/main/micronaut-app.
+
 # JobRunr Micronaut example
 
 This repository shows an example how you can integrate [JobRunr](https://www.jobrunr.io) and [Micronaut](https://micronaut.io/).
